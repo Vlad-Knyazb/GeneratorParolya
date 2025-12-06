@@ -1,0 +1,313 @@
+/* --------------------------- HomeWork ------------------------------ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+    text-align: center;
+}
+
+.header {
+    margin-bottom: 30px;
+}
+
+.email-icon {
+    font-size: 50px;
+    color: #4285f4;
+    margin-bottom: 20px;
+    background-color: #f0f7ff;
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+h1 {
+    color: #202124;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.header p {
+    color: #5f6368;
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+.email {
+    font-weight: bold;
+    color: #4285f4;
+}
+
+.code-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.code-block {
+    width: 70px;
+    height: 90px;
+    background-color: #f8f9fa;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 36px;
+    font-weight: bold;
+    color: #202124;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    border: 2px solid #e8eaed;
+    transition: all 0.3s ease;
+}
+
+.code-block:hover {
+    border-color: #4285f4;
+    transform: translateY(-5px);
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+.btn {
+    padding: 16px 24px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.generate-btn {
+    background-color: #4285f4;
+    color: white;
+}
+
+.generate-btn:hover {
+    background-color: #3367d6;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(66, 133, 244, 0.3);
+}
+
+.refresh-btn {
+    background-color: #f1f3f4;
+    color: #5f6368;
+}
+
+.refresh-btn:hover {
+    background-color: #e8eaed;
+    transform: translateY(-3px);
+}
+
+.info {
+    margin-top: 30px;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    color: #5f6368;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.info i {
+    color: #4285f4;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ----------------------------------- ClassWork --------------------------------------
+
+@import url("https://fonts.googleapis.com/css?family=Muli&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #111;
+  margin: 0;
+}
+
+#container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  max-width: 400px;
+  max-height: 80vh;
+}
+
+.square {
+  background-color: #1d1d1d;
+  box-shadow: 0 0 2px #000;
+  margin: 2px;
+  width: 16px;
+  height: 16px;
+  transition: 5s ease;
+}
+
+.square:hover {
+  transition-duration: 0s;
+}
+
+/* INSERT CSS HERE */
+
+/* .panel {
+  height: 20vh;
+  width: 350px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.panel-item:has(input:checked) {
+  transform: scale(1.25);
+  opacity: 1;
+}
+
+.panel-item {
+  opacity: 0.5;
+}
+
+.panel-item label {
+  padding: 15px 30px;
+  color: purple;
+  border-radius: 5px;
+  border: 2px solid purple;
+  cursor: pointer;
+  font-size: 2.5rem;
+}
+
+.panel-item input[type="radio"] {
+  display: none;
+}
+
+.panel-item input[type="radio"]:checked ~ label {
+  color: black;
+  background-color: purple;
+  box-shadow: 0px 0px 15px 0px rgba(189, 53, 189, 1);
+}  */
